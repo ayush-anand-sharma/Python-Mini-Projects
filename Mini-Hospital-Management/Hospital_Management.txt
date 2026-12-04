@@ -1,0 +1,40 @@
+# Parent location: Mini-Hospital-Management/ (project root folder).
+# File: Hospital_Management.txt
+# Purpose: Project overview and a guide to how the source files fit together.
+# This file is documentation only; it contains no executable code or code variables.
+
+#---------------------------HOSPITAL MANAGEMENT SYSTEM------------------------
+
+# What are we building?
+# we are building Hospital Management System. It is a small program that runs in terminal and it works like a very simple version of the software a real hospital uses.
+
+# What it can do?
+# Add paitent and doctors
+# Show the list of paitent and doctors
+# Book an appointment between a paitent and a doctors.
+# Show all the oppintments
+# Handle mistakes without crashing, for an example if someone types letters instead of age.
+
+# we are using only pure python. There is no database, no files and no website, just the python we have already learned.
+
+# Why are we building it?
+# once project lets us practise four important topics together.
+
+# Topics                             where we use it.
+# Modules :   The project is split into 4 files that import each other  
+# OOP  :     classes like Paitent and Doctor plus inheritance
+# Functions : The menu numper  input and methods inside classes
+# Exception Handling : try/except and our own custom error
+
+# How are we building it?
+# we build it in 4 small steps, one files at a time. Each file has only one job
+
+# exception.py --> This files holds our own error messages like "Paitent no found"
+# Models.py ---> This files holds the buleprint(classes) for a person, searches for them and book appointment.
+# hospital.py ---> This file is the brain. It adds people, searches for the, and books appointment.
+# main.py ---> This file is the menu the user sees. It talks to the user and calls the brain.
+
+
+# One Key Idea to Remember
+
+# Paitent and Doctor are both people so they share common things like name and age. we write those once in a person class and both classes inherit them. This is inheritance and it saves us from writing the same code twice.
