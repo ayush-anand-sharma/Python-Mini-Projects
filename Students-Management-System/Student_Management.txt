@@ -1,0 +1,43 @@
+# Parent location: Student-Management/ (project root folder).
+# File: Student_Management.txt
+# Purpose: Project overview and a guide to how the source files work together.
+# This file is documentation only; it contains no executable code or variables.
+
+#--------------------------STUDENT MANAGEMENT SYSTEM--------------------------
+
+# What are we building?
+# We are building a Student Management System. It is a small Python program that runs in the terminal and helps manage student records.
+
+# What can it do?
+# Add new students.
+# Show the list of all students.
+# Search for a student using their ID.
+# Update student information.
+# Delete student records.
+# Handle errors without crashing, for example, entering letters instead of numbers for age.
+
+# We are using pure Python. There is no database or permanent file storage. Student records are stored in a Python dictionary and are lost when the program closes.
+
+# Why are we building it?
+# This project lets us practise important Python programming concepts together.
+
+# Topics                         Where we use them.
+# Modules : The project is divided into 3 Python files that import from each other.
+# OOP : Classes like Student and StudentManagement are used to organize student data and operations.
+# Functions : Methods are used to add, display, search, update and delete students.
+# Dictionary : Stores student objects using student IDs as keys.
+# Loops : while loop displays the menu repeatedly and for loop displays student records.
+# Exception Handling : try/except handles errors and custom exceptions handle specific problems.
+
+# How are we building it?
+# We build the project in 3 files, and each file has its own job.
+
+# exceptions.py ---> This file contains our custom errors like StudentNotFoundError, DuplicateStudentError and InvalidStudentDataError.
+# models.py -------> This file contains the Student and StudentManagement classes. It stores student information and performs all student management operations.
+# main.py ---------> This file contains the menu the user sees. It takes input from the user and calls the methods from StudentManagement.
+
+# One Key Idea to Remember
+
+# The Student class acts as a blueprint for creating student objects.
+# The StudentManagement class manages all those objects using a dictionary.
+# The student ID is used as the dictionary key, making it easier to find, update and delete student records.
