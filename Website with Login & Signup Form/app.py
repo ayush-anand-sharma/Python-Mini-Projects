@@ -1,11 +1,13 @@
-from flask import Flask, render_template, request, make_response
+from flask import Flask, render_template, request, make_response, session
 import mysql.connector as sql
 
 app = Flask(__name__)
+app.secret_key = "Ayush2004"
 
 @app.route("/")
 def home():
-    if request.cookies.get("email"):
+    # if request.cookies.get("email"):
+    if session.get("email"):
         return render_template("login.html")
     return render_template("index.html")
 
@@ -46,9 +48,12 @@ def login():
             
     else:
         if data:
-            resp = make_response(render_template('login.html'))
-            resp.set_cookie("email",email)
-            return resp
+            # resp = make_response(render_template('login.html'))
+            # resp.set_cookie("email",email)
+            # return resp
+            
+            session["email"] = email
+            return render_template("login.html")
         else:
             msg = "Invalid Credentials"
             return render_template("error.html", error = msg)
@@ -56,8 +61,10 @@ def login():
 
 @app.route('/logout')
 def logout():
-    resp = make_response(render_template('index.html'))
-    resp.delete_cookie("email")
-    return resp
+    # resp = make_response(render_template('index.html'))
+    # resp.delete_cookie("email")
+    # return resp
+    session.clear()
+    return render_template("index.html")
 
 app.run(debug=True)
